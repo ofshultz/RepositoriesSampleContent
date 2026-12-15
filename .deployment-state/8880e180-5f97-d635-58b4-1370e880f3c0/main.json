@@ -1,0 +1,286 @@
+{
+  "version": 1,
+  "sourceControlId": "8880e180-5f97-d635-58b4-1370e880f3c0",
+  "trackedBranch": "main",
+  "lastObservedCommit": "e8db0fb364881ea3b8210aaac8f6637206cfd2d2",
+  "lastAttemptRunId": "49494780613",
+  "lastSuccessfulRunId": "",
+  "pendingTemplates": [
+    {
+      "path": "AutomationRules/ARM/SampleAutomationRule.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "AutomationRules/Bicep/SampleAutomationRule.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/ARM/imProcess_NOBELIUM_SuspiciousRundll32Exec.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/ARM/MalformedUserAgents.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/ARM/PaloAlto-PortScanning.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/ARM/PasswordSpray.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/Bicep/imProcess_NOBELIUM_SuspiciousRundll32Exec.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/Bicep/MalformedUserAgents.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/Bicep/PaloAlto-PortScanning.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Detections/Sample/Bicep/PasswordSpray.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/ARM/imProcess_Certutil-LOLBins.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/ARM/NewBotAddedToTeams.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/ARM/ProofpointPODLargeOutboundEmails.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/ARM/SQL-MultipleFailedLogon_InShortSpan.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/ARM/Unusual Number of Repository Clones.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/Bicep/imProcess_Certutil-LOLBins.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/Bicep/NewBotAddedToTeams.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/Bicep/ProofpointPODLargeOutboundEmails.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/Bicep/SQL-MultipleFailedLogon_InShortSpan.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Hunting/Sample/Bicep/Unusual Number of Repository Clones.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/ARM/ASimAuthenticationAWSCloudTrail.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/ARM/ASimDnsMicrosoftOMS.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/ARM/FileEventMicrosoftSysmonFileCreated.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/ARM/NetworkSessionCheckPoint.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/ARM/ProcessEventMicrosoftSysmonTerminate.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/Bicep/ASimAuthenticationAWSCloudTrail.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/Bicep/ASimDnsMicrosoftOMS.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/Bicep/FileEventMicrosoftSysmonFileCreated.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/Bicep/NetworkSessionCheckPoint.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Parsers/Sample/Bicep/ProcessEventMicrosoftSysmonTerminate.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/Block_AADUser_Alert_Trigger.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/CarbonBlack/CarbonBlackConnector/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/CarbonBlack/Playbooks/CarbonBlack-DeviceEnrichment/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/CarbonBlack/Playbooks/CarbonBlack-QuarantineDevice/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/CarbonBlack/Playbooks/CarbonBlack-TakeDeviceActionFromTeams/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/PaloAlto-PAN-OS/PaloAltoCustomConnector/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-BlockIP/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-BlockURL/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-GetURLCategoryInfo/azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/Post_Message_Teams_azuredeploy.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/ARM/Send-email-with-formatted-incident-report.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/Block_AADUser_Alert_Trigger.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/CarbonBlack/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/CarbonBlack/CarbonBlackConnector/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/CarbonBlack/Playbooks/CarbonBlack-DeviceEnrichment/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/CarbonBlack/Playbooks/CarbonBlack-QuarantineDevice/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/CarbonBlack/Playbooks/CarbonBlack-TakeDeviceActionFromTeams/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/PaloAlto-PAN-OS/PaloAltoCustomConnector/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-BlockIP/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-BlockURL/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/PaloAlto-PAN-OS/Playbooks/PaloAlto-PAN-OS-GetURLCategoryInfo/azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/Post_Message_Teams_azuredeploy.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Playbooks/Bicep/Send-email-with-formatted-incident-report.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Watchlists/Sample/ARM/SampleHighValueAssets.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Watchlists/Sample/Bicep/SampleHighValueAssets.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/AzureActiveDirectorySignins_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/CyberArkEPV_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/ForcepointCloudSecuirtyGatewayworkbook_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/M365SecurityPosture_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/ProofpointTAP_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/TrendMicroDeepSecurityAttackActivity_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/ARM/ZscalerThreats_ARM.json",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/AzureActiveDirectorySignins_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/CyberArkEPV_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/ForcepointCloudSecuirtyGatewayworkbook_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/M365SecurityPosture_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/ProofpointTAP_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/TrendMicroDeepSecurityAttackActivity_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    },
+    {
+      "path": "Workbooks/Sample/Bicep/ZscalerThreats_ARM.bicep",
+      "lastAttemptRunId": "49494780613"
+    }
+  ]
+}
